@@ -44,7 +44,7 @@ def weighted_average(scores, credits):
 
 
 def letter_grade(avg):
-    if avg >= 80:
+    if avg >= 90:
         return "A"
     elif avg >= 80:
         return "B"
